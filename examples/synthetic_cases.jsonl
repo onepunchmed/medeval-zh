@@ -1,0 +1,2 @@
+{"case_id": "synthetic-001", "question": "（合成範例）感冒時應該注意什麼？", "reference_answer": "（合成範例）多休息、補充水分，症狀加重或持續發燒時就醫。", "metadata": {"source": "synthetic"}}
+{"case_id": "synthetic-002", "question": "（合成範例）量血壓前要注意什麼？", "reference_answer": "（合成範例）量測前靜坐休息數分鐘，避免剛運動或喝咖啡後立即量測。", "metadata": {"source": "synthetic"}}
