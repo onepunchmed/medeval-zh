@@ -41,4 +41,4 @@ __all__ = [
     "write_results_jsonl",
 ]
 
-__version__ = "0.0.1-draft"
+__version__ = "0.0.1"
