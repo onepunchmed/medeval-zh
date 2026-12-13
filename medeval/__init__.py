@@ -12,6 +12,16 @@ from .interfaces import (
     score_case,
     build_report,
 )
+from .io import (
+    CaseFormatError,
+    case_from_dict,
+    case_to_dict,
+    iter_cases,
+    load_cases,
+    result_from_dict,
+    result_to_dict,
+    write_results_jsonl,
+)
 
 __all__ = [
     "EvalCase",
@@ -21,6 +31,14 @@ __all__ = [
     "run_evaluation",
     "score_case",
     "build_report",
+    "CaseFormatError",
+    "case_from_dict",
+    "case_to_dict",
+    "iter_cases",
+    "load_cases",
+    "result_from_dict",
+    "result_to_dict",
+    "write_results_jsonl",
 ]
 
 __version__ = "0.0.1-draft"
