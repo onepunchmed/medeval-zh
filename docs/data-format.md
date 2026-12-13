@@ -26,3 +26,21 @@
 | `scores` | array | 指標分數清單；指標定義不在公開範圍 |
 
 範例分數為示範值，不代表任何內部門檻或校準參數。
+
+## 讀寫工具（`medeval.io`）
+
+公開層附帶只處理格式的讀寫工具，不含任何評分邏輯：
+
+```python
+from medeval import load_cases, write_results_jsonl, CaseFormatError
+
+try:
+    cases = load_cases("examples/synthetic_cases.jsonl")
+except CaseFormatError as err:
+    print(err)  # 例如：line 3: missing required field 'question'
+```
+
+- `load_cases` / `iter_cases`：讀 UTF-8 JSONL（容許 BOM 與空白行），檢查必要欄位、
+  字串型別、非空白、`metadata` 為物件、`case_id` 不重複；錯誤訊息附行號。
+- `result_to_dict` / `result_from_dict`：結果與輸出格式互轉。
+- `write_results_jsonl`：寫出 UTF-8 JSONL，中文不轉成 `\uXXXX`。
