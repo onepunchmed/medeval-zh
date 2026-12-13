@@ -23,4 +23,4 @@ __all__ = [
     "build_report",
 ]
 
-__version__ = "0.0.1-draft"
+__version__ = "0.0.1"
