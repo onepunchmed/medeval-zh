@@ -1,0 +1,6 @@
+{"case_id": "synthetic-101", "question": "（合成範例）流感疫苗大概多久接種一次？", "reference_answer": "（合成範例）一般建議每年接種一次，可在流感季前向醫療院所詢問接種時程。", "metadata": {"source": "synthetic", "topic": "預防保健"}}
+{"case_id": "synthetic-102", "question": "（合成範例）跑步扭到腳踝，當下可以怎麼處理？", "reference_answer": "（合成範例）先停止活動、冰敷、抬高患肢並適度加壓；若無法承重或腫痛持續加劇，應就醫評估。", "metadata": {"source": "synthetic", "topic": "運動傷害"}}
+{"case_id": "synthetic-103", "question": "（合成範例）夏天怎麼預防中暑？", "reference_answer": "（合成範例）避免正午長時間曝曬、少量多次補充水分、穿著透氣衣物；出現頭暈噁心時移到陰涼處休息，必要時就醫。", "metadata": {"source": "synthetic", "topic": "環境健康"}}
+{"case_id": "synthetic-104", "question": "（合成範例）洗手要洗多久才夠？", "reference_answer": "（合成範例）用肥皂搓洗手心、手背、指縫、指尖與手腕，至少約 20 秒後再沖淨擦乾。", "metadata": {"source": "synthetic", "topic": "感染預防"}}
+{"case_id": "synthetic-105", "question": "（合成範例）藥袋上寫「飯後服用」是什麼意思？", "reference_answer": "（合成範例）通常指用餐後不久服用；實際服用時間與方式以藥師或醫師說明為準，有疑問請詢問藥師。", "metadata": {"source": "synthetic", "topic": "用藥常識"}}
+{"case_id": "synthetic-106", "question": "（合成範例）晚上睡不好，生活上可以先調整什麼？", "reference_answer": "（合成範例）固定作息時間、睡前減少使用 3C 產品與咖啡因；若長期影響日間生活，建議就醫評估。", "metadata": {"source": "synthetic", "topic": "生活型態"}}

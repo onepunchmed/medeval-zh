@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/onepunchmed/medeval-zh/docs/schema/case.schema.json",
+  "title": "medeval-zh EvalCase (one JSONL line)",
+  "type": "object",
+  "required": ["case_id", "question", "reference_answer"],
+  "properties": {
+    "case_id": {"type": "string", "minLength": 1},
+    "question": {"type": "string", "minLength": 1},
+    "reference_answer": {"type": "string", "minLength": 1},
+    "metadata": {"type": ["object", "null"]}
+  },
+  "additionalProperties": true
+}

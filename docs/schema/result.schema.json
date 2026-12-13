@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/onepunchmed/medeval-zh/docs/schema/result.schema.json",
+  "title": "medeval-zh EvalResult",
+  "type": "object",
+  "required": ["case_id", "model_answer", "scores"],
+  "properties": {
+    "case_id": {"type": "string", "minLength": 1},
+    "model_answer": {"type": "string"},
+    "scores": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["metric_name", "score"],
+        "properties": {
+          "metric_name": {"type": "string"},
+          "score": {"type": "number"},
+          "details": {"type": "object"}
+        }
+      }
+    }
+  }
+}

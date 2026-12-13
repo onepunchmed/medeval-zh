@@ -30,7 +30,11 @@ config = EvalConfig(model_name="your-model-name")
 
 ## 資料格式
 
-輸入與輸出格式見 `docs/data-format.md`，合成範例見 `examples/`。
+輸入與輸出格式見 `docs/data-format.md`，JSON Schema 見 `docs/schema/`，合成範例見 `examples/`。
+
+## 參與貢獻
+
+歡迎文件、合成範例、測試與 CI 的貢獻，請先看 [`CONTRIBUTING.md`](CONTRIBUTING.md)。
 
 ## 授權
 
@@ -40,3 +44,13 @@ Apache License 2.0，見 `LICENSE`。
 
 `examples/` 內所有範例均為全新編寫的合成內容，不取自任何內部題庫、
 真實案例或病患資料。
+
+## English summary
+
+medeval-zh publishes the **public interface and documentation** of a
+Traditional-Chinese medical AI evaluation framework: dataclasses, function
+signatures, the JSONL/JSON data format (with JSON Schemas under
+`docs/schema/`), a CLI shape, and fully synthetic examples. Evaluation
+logic, scoring, calibration, thresholds and question banks are not part
+of this repository. Contributions of docs, synthetic examples, tests and
+CI are welcome; see `CONTRIBUTING.md`. Licensed under Apache-2.0.
